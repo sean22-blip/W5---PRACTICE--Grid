@@ -1,0 +1,27 @@
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto auto auto;
+    gap: 5px;
+    background-color: black;
+    padding: 5px;
+}
+
+.container > div {
+    background-color: #4A90E2;
+    padding: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.btmTop {
+    grid-column: 1 / 4;
+}
+
+.bcde:nth-of-type(2) {
+    grid-row: 2 / 4;
+}
+
+.bcde:nth-of-type(5) {
+    grid-column: 2 / 4;
+}

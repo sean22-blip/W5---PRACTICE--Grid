@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Grid Layout</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f0f0f0;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-image {
+            width: 100%;
+            aspect-ratio: 1;
+            background-color: #d0d0d0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            font-size: 20px;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .card-description {
+            font-size: 14px;
+            color: #666;
+            line-height: 1.5;
+        }
+
+        /* Tablets (> 601px): 2 columns */
+        @media (min-width: 601px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Extra-large screens (> 1024px): 3 columns */
+        @media (min-width: 1024px) {
+            .container {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 1</h3>
+                <p class="card-description">This is a description for Card 1</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 2</h3>
+                <p class="card-description">This is a description for Card 2</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 3</h3>
+                <p class="card-description">This is a description for Card 3</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 4</h3>
+                <p class="card-description">This is a description for Card 4</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 5</h3>
+                <p class="card-description">This is a description for Card 5</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-image">150 x 150</div>
+            <div class="card-content">
+                <h3 class="card-title">Card 6</h3>
+                <p class="card-description">This is a description for Card 6</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

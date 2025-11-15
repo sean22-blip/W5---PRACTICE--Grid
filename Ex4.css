@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: auto 1fr 1fr;
+    gap: 20px;
+    padding: 20px;
+    height: 100vh;
+}
+
+.boxes {
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    transition: transform 0.3s ease;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.boxes:hover {
+    cursor: pointer;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+
+#box1 {
+    grid-column: 1 / -1;
+    background: #667eea;
+    color: white;
+    font-size: 2rem;
+}
+
+#box2 {
+    background: #f093fb;
+}
+
+#box3 {
+    background: #4facfe;
+}
+
+#box4 {
+    background: #43e97b;
+}
+
+#box5 {
+    background: #fa709a;
+}
+
+#box1:hover {
+    background: #002fff;
+}
+
+#box2:hover {
+    background: #f06dff;
+}
+
+#box3:hover {
+    background: #1e96ff;
+}
+
+#box4:hover {
+    background: #27ff6f;
+}
+
+#box5:hover {
+    background: #ff457d;
+}
+
+/* Small boxes styling */
+.small-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(255, 255, 255, 0.3);
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    transition: all 0.3s ease;
+}
+
+.small-box:hover {
+    background: rgba(255, 255, 255, 0.5);
+    transform: scale(1.1);
+}
+
+#box1 .small-box {
+    background: rgba(255, 255, 255, 0.2);
+    border-color: rgba(255, 255, 255, 0.4);
+}
